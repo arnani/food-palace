@@ -1,0 +1,205 @@
+Onion|yellow onion,red onion,pyaz,brown onion|Onions, raw|cup 160,piece 110,slice 14
+Spring onion|scallion,green onion|Onions, spring or scallions (includes tops and bulb), raw|cup 100,piece 15
+Shallot||Shallots, raw|tbsp 10,piece 25
+Leek||Leeks, (bulb and lower leaf-portion), raw|cup 89,piece 89
+Garlic|lehsun,garlic clove|Garlic, raw|clove 3,tsp 2.8
+Ginger|adrak,fresh ginger,ginger root|Ginger root, raw|tsp 2,inch 11
+Tomato|tamatar,plum tomato|Tomatoes, red, ripe, raw, year round average|cup 180,piece 123,slice 20
+Tomato paste|tomato puree concentrate|Tomato products, canned, paste, without salt added|cup 262
+Tomato puree||Tomato products, canned, puree, without salt added|cup 250
+Canned tomatoes|chopped tomatoes,diced tomatoes,tinned tomatoes|Tomatoes, red, ripe, canned, packed in tomato juice|cup 240,can 400
+Potato|aloo,white potato|Potatoes, flesh and skin, raw|cup 150,piece 213
+Sweet potato|shakarkandi|Sweet potato, raw, unprepared|cup 133,piece 130
+Carrot|gajar|Carrots, raw|cup 128,piece 61
+Beetroot|beet,beets|Beets, raw|cup 136,piece 82
+Daikon radish|mooli,daikon,radish|Radishes, oriental, raw|cup 116,piece 338
+Spinach|palak,baby spinach|Spinach, raw|cup 30,bunch 340
+Kale||Kale, raw|cup 21
+Mustard greens|mustard greens,sarson|Mustard greens, raw|cup 56
+Lettuce|romaine|Lettuce, cos or romaine, raw|cup 47
+Rocket|arugula|Arugula, raw|cup 20
+Cabbage|green cabbage,patta gobi|Cabbage, raw|cup 89
+Cauliflower|gobi|Cauliflower, raw|cup 107,piece 575
+Broccoli||Broccoli, raw|cup 91,piece 608
+Green pepper|green bell pepper,capsicum,shimla mirch|Peppers, sweet, green, raw|cup 149,piece 119
+Red pepper|red bell pepper,red capsicum|Peppers, sweet, red, raw|cup 149,piece 119
+Green chilli|green chili,green chile,hari mirch,chilli|Peppers, hot chili, green, raw|cup 150,piece 5
+Jalapeno|jalapeño|Peppers, jalapeno, raw|cup 90,piece 14
+Aubergine (eggplant)|eggplant,aubergine,brinjal,baingan|Eggplant, raw|cup 82,piece 548
+Courgette (zucchini)|zucchini,courgette|Squash, summer, zucchini, includes skin, raw|cup 124,piece 196
+Pumpkin||Pumpkin, raw|cup 116
+Butternut squash||Squash, winter, butternut, raw|cup 140
+Okra|bhindi,lady finger,ladies finger|Okra, raw|cup 100,piece 12
+Bitter gourd|karela,bitter melon|Balsam-pear (bitter gourd), pods, raw|cup 93,piece 124
+Bottle gourd|lauki,dudhi,sorakaya|Gourd, white-flowered (calabash), raw|cup 116
+Ridge gourd|turai,beerakaya,luffa|Gourd, dishcloth (towelgourd), raw|cup 95
+Drumstick pods|moringa pods,munakkaya|Drumstick pods, raw|cup 100,piece 11
+Drumstick leaves|moringa leaves|Drumstick leaves, raw|cup 21
+Green beans|french beans|Beans, snap, green, raw|cup 100
+Green peas|peas,matar|Peas, green, raw|cup 145
+Sweetcorn|corn,sweet corn,maize|Corn, sweet, yellow, raw|cup 145,piece 90
+Cucumber|kheera|Cucumber, with peel, raw|cup 104,piece 301
+Celery||Celery, raw|cup 101,stalk 40
+Asparagus||Asparagus, raw|cup 134,spear 16
+Mushrooms|button mushroom,white mushrooms|Mushrooms, white, raw|cup 70,piece 18
+Coriander leaves|cilantro,fresh coriander,dhania leaves|Coriander (cilantro) leaves, raw|cup 16,bunch 60
+Mint leaves|mint,pudina|Spearmint, fresh|tbsp 5.7
+Parsley||Parsley, fresh|cup 60
+Basil|fresh basil|Basil, fresh|cup 24,leaf 0.5
+Lemongrass||Lemon grass (citronella), raw|cup 67
+Lemon juice||Lemon juice, raw|cup 244,lemon 48
+Lime juice||Lime juice, raw|cup 242,lime 44
+Tamarind|imli|Tamarinds, raw|cup 120
+Banana||Bananas, raw|cup 150,piece 118
+Apple||Apples, raw, with skin|cup 125,piece 182
+Mango||Mangos, raw|cup 165,piece 336
+Orange||Oranges, raw, all commercial varieties|cup 180,piece 131
+Avocado||Avocados, raw, all commercial varieties|cup 150,piece 201
+Strawberries|strawberry|Strawberries, raw|cup 152,piece 12
+Blueberries|blueberry|Blueberries, raw|cup 148
+Raspberries|raspberry|Raspberries, raw|cup 123
+Grapes||Grapes, red or green (European type, such as Thompson seedless), raw|cup 151
+Pineapple||Pineapple, raw, all varieties|cup 165
+Papaya||Papayas, raw|cup 145
+Pomegranate||Pomegranates, raw|cup 174
+Watermelon||Watermelon, raw|cup 152
+Dates|date,khajur|Dates, medjool|piece 24
+Raisins|kishmish|Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)|cup 145
+White rice, uncooked|rice,white rice,raw rice,basmati rice,long grain rice|Rice, white, long-grain, regular, raw, unenriched|cup 185
+Brown rice, uncooked|brown rice|Rice, brown, long-grain, raw|cup 185
+White rice, cooked|cooked rice|Rice, white, long-grain, regular, unenriched, cooked without salt|cup 158
+Flattened rice (poha)|poha|Rice, white, medium-grain, raw, unenriched|cup 90
+Whole wheat flour|atta,wholemeal flour,whole-wheat flour|Wheat flour, whole-grain|cup 120
+White flour|flour,plain flour,all-purpose flour,all purpose flour,maida|Wheat flour, white, all-purpose, unenriched|cup 125
+Semolina|rava,sooji,suji|Semolina, unenriched|cup 167
+Chickpea flour|besan,gram flour|Chickpea flour (besan)|cup 92
+Rice flour||Rice flour, white, unenriched|cup 158
+Millet|bajra|Millet, raw|cup 200
+Cornflour (cornstarch)|cornstarch,cornflour,corn starch|Cornstarch|cup 128
+Oats|rolled oats,porridge oats|Oats|cup 81
+Quinoa, uncooked|quinoa|Quinoa, uncooked|cup 170
+Couscous, dry|couscous|Couscous, dry|cup 173
+Bulgur, dry|bulgur|Bulgur, dry|cup 140
+Pasta, dry|pasta,spaghetti,penne,macaroni|Pasta, dry, unenriched|cup 100
+Rice noodles, dry|rice noodles|Rice noodles, dry|cup 100
+Bread, white|white bread,bread|Bread, white, commercially prepared (includes soft bread crumbs)|slice 25
+Bread, whole wheat|whole wheat bread,brown bread,wholemeal bread|Bread, whole-wheat, commercially prepared|slice 32
+Breadcrumbs|bread crumbs|Bread, crumbs, dry, grated, plain|cup 108
+Red lentils, dry|masoor dal,red lentils,masoor|Lentils, pink or red, raw|cup 192
+Lentils, dry|lentils,brown lentils,green lentils,dal|Lentils, raw|cup 192
+Mung beans, dry|moong,moong dal,green gram|Mung beans, mature seeds, raw|cup 207
+Black gram (urad), dry|urad dal,urad,black gram|Mungo beans, mature seeds, raw|cup 207
+Pigeon peas (toor dal), dry|toor dal,tur dal,arhar dal,kandi pappu|Pigeon peas (red gram), mature seeds, raw|cup 205
+Split peas, dry|split peas|Peas, green, split, mature seeds, raw|cup 197
+Chickpeas, dry|chana,garbanzo beans dry,chana dal,kabuli chana|Chickpeas (garbanzo beans, bengal gram), mature seeds, raw|cup 200
+Chickpeas, canned or cooked|chickpeas,garbanzo beans,canned chickpeas|Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt|cup 164,can 240
+Kidney beans, dry|rajma|Beans, kidney, all types, mature seeds, raw|cup 184
+Kidney beans, cooked|kidney beans|Beans, kidney, all types, mature seeds, cooked, boiled, without salt|cup 177,can 240
+Black beans, dry||Beans, black, mature seeds, raw|cup 194
+Black beans, cooked|black beans|Beans, black, mature seeds, cooked, boiled, without salt|cup 172,can 240
+Black-eyed peas, dry|cowpeas,black eyed peas,lobia,alasandalu|Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw|cup 167
+Soybeans, dry|soya beans,soybeans|Soybeans, mature seeds, raw|cup 186
+Tofu, extra firm|tofu,firm tofu|Tofu, raw, firm, prepared with calcium sulfate|cup 252
+Tofu, soft|silken tofu|Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)|cup 248
+Tempeh||Tempeh|cup 166
+Chicken breast, raw|chicken breast,chicken,boneless chicken|Chicken, broilers or fryers, breast, meat only, raw|piece 174
+Chicken thigh, raw|chicken thigh,chicken thighs|Chicken, broilers or fryers, dark meat, thigh, meat only, raw|piece 149
+Chicken, whole, meat only, raw|whole chicken|Chicken, broilers or fryers, meat only, raw|
+Chicken mince, raw|ground chicken,minced chicken|Chicken, ground, raw|
+Turkey mince, raw|ground turkey,minced turkey|Turkey, ground, raw|
+Beef mince, 80% lean, raw|ground beef,beef mince,minced beef|Beef, ground, 80% lean meat / 20% fat, raw|
+Beef mince, 95% lean, raw|lean ground beef|Beef, ground, 95% lean meat / 5% fat, raw|
+Lamb mince, raw|lamb,ground lamb,mutton,keema|Lamb, ground, raw|
+Goat meat, raw|goat|Game meat, goat, raw|
+Pork mince, raw|pork,ground pork|Pork, fresh, ground, raw|
+Bacon, raw|bacon|Pork, cured, bacon, unprepared|slice 28
+Egg|eggs,whole egg|Egg, whole, raw, fresh|piece 50
+Egg white|egg whites|Egg, white, raw, fresh|piece 33
+Egg yolk|egg yolks|Egg, yolk, raw, fresh|piece 17
+Salmon, raw|salmon|Fish, salmon, Atlantic, farmed, raw|piece 170
+Tuna, canned in water|tuna,canned tuna|Fish, tuna, light, canned in water, drained solids|can 165
+Cod, raw|cod,white fish|Fish, cod, Atlantic, raw|piece 170
+Tilapia, raw|tilapia|Fish, tilapia, raw|piece 116
+Mackerel, raw|mackerel|Fish, mackerel, Atlantic, raw|piece 112
+Sardines, canned|sardines|Fish, sardine, Atlantic, canned in oil, drained solids with bone|piece 12
+Prawns (shrimp), raw|shrimp,prawns,prawn|Crustaceans, shrimp, raw|piece 12
+Whole milk|milk|Milk, whole, 3.25% milkfat, with added vitamin D|cup 244
+Semi-skimmed milk (2%)|2% milk,semi skimmed milk|Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D|cup 244
+Skimmed milk|skim milk,fat free milk|Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)|cup 245
+Plain yogurt, whole milk|yogurt,yoghurt,curd,dahi|Yogurt, plain, whole milk|cup 245
+Greek yogurt, plain nonfat|greek yogurt,greek yoghurt|Yogurt, Greek, plain, nonfat|cup 245
+Buttermilk|chaas|Milk, buttermilk, fluid, cultured, lowfat|cup 245
+Double cream|heavy cream,whipping cream,cream|Cream, fluid, heavy whipping|cup 238
+Sour cream||Cream, sour, cultured|cup 230
+Paneer||Cheese, paneer|cup 150
+Cheddar cheese|cheddar,cheese|Cheese, cheddar|cup 113,slice 28
+Mozzarella||Cheese, mozzarella, whole milk|cup 112
+Parmesan, grated|parmesan|Cheese, parmesan, grated|cup 100
+Feta||Cheese, feta|cup 150
+Cream cheese||Cheese, cream|cup 232
+Cottage cheese||Cheese, cottage, lowfat, 2% milkfat|cup 226
+Butter|salted butter|Butter, salted|cup 227
+Butter, unsalted|unsalted butter|Butter, without salt|cup 227
+Ghee|clarified butter|Butter oil, anhydrous|cup 205
+Olive oil|extra virgin olive oil|Oil, olive, salad or cooking|cup 216
+Vegetable oil|oil,cooking oil,soybean oil|Oil, soybean, salad or cooking|cup 218
+Sunflower oil||Oil, sunflower, linoleic, (approx. 65%)|cup 218
+Canola (rapeseed) oil|canola oil,rapeseed oil|Oil, canola|cup 218
+Coconut oil||Oil, coconut|cup 218
+Groundnut oil|peanut oil|Oil, peanut, salad or cooking|cup 216
+Sesame oil|gingelly oil|Oil, sesame, salad or cooking|cup 218
+Mustard oil||Oil, mustard|cup 218
+Mayonnaise|mayo|Salad dressing, mayonnaise, regular|cup 220
+Coconut, fresh|coconut,grated coconut|Nuts, coconut meat, raw|cup 80
+Coconut milk||Nuts, coconut milk, canned (liquid expressed from grated meat and water)|cup 226
+Almonds|almond,badam|Nuts, almonds|cup 143,piece 1.2
+Cashews|cashew,kaju|Nuts, cashew nuts, raw|cup 130,piece 1.6
+Walnuts|walnut,akhrot|Nuts, walnuts, english|cup 117
+Pistachios|pistachio,pista|Nuts, pistachio nuts, raw|cup 123
+Peanuts|peanut,groundnuts|Peanuts, all types, raw|cup 146
+Peanut butter||Peanut butter, smooth style, with salt|cup 258
+Sesame seeds|til|Seeds, sesame seeds, whole, dried|cup 144
+Tahini||Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)|cup 240
+Chia seeds|chia|Seeds, chia seeds, dried|tbsp 12
+Flaxseed|flax seeds,linseed|Seeds, flaxseed|cup 168
+Sunflower seeds||Seeds, sunflower seed kernels, dried|cup 140
+Pumpkin seeds|pepitas|Seeds, pumpkin and squash seed kernels, dried|cup 129
+Sugar|white sugar,granulated sugar|Sugars, granulated|cup 200
+Brown sugar|jaggery,gur|Sugars, brown|cup 220
+Honey||Honey|cup 339
+Maple syrup||Syrups, maple|cup 315
+Cocoa powder|cocoa|Cocoa, dry powder, unsweetened|cup 86
+Dark chocolate|chocolate|Chocolate, dark, 70-85% cacao solids|square 10
+Salt|table salt,sea salt|Salt, table|tsp 6
+Water||Water, tap, drinking|cup 237
+Soy sauce||Soy sauce made from soy and wheat (shoyu)|tbsp 16
+Fish sauce||Sauce, fish, ready-to-serve|tbsp 18
+Vinegar|white vinegar|Vinegar, distilled|cup 238
+Ketchup|tomato ketchup|Catsup|tbsp 17
+Mustard|prepared mustard|Mustard, prepared, yellow|tsp 5
+Baking powder, low sodium||Leavening agents, baking powder, double-acting, sodium aluminum sulfate|tsp 4.6
+Baking soda|bicarbonate of soda|Leavening agents, baking soda|tsp 4.6
+Yeast, dry|yeast|Leavening agents, yeast, baker's, active dry|tsp 4
+Vegetable stock|vegetable broth|Soup, vegetable broth, ready to serve|cup 221
+Chicken stock|chicken broth|Soup, chicken broth, ready-to-serve|cup 249
+Turmeric|haldi|Spices, turmeric, ground|tsp 3
+Cumin seeds|cumin,jeera,ground cumin|Spices, cumin seed|tsp 2.1
+Coriander, ground|coriander powder,ground coriander,coriander seeds,dhania powder|Spices, coriander seed|tsp 1.8
+Red chilli powder|cayenne,red chili powder,chilli powder,chili powder,lal mirch|Spices, pepper, red or cayenne|tsp 1.8
+Paprika||Spices, paprika|tsp 2.3
+Curry powder|garam masala|Spices, curry powder|tsp 2
+Black pepper|pepper,ground black pepper|Spices, pepper, black|tsp 2.3
+Mustard seeds|rai|Spices, mustard seed, ground|tsp 2
+Fenugreek seeds|methi seeds|Spices, fenugreek seed|tsp 3.7
+Fennel seeds|saunf|Spices, fennel seed|tsp 2
+Cardamom|elaichi|Spices, cardamom|tsp 2,pod 0.3
+Cinnamon|dalchini,ground cinnamon|Spices, cinnamon, ground|tsp 2.6
+Cloves|laung,ground cloves|Spices, cloves, ground|tsp 2.1
+Nutmeg||Spices, nutmeg, ground|tsp 2.2
+Bay leaf|tej patta,bay leaves|Spices, bay leaf|tsp 0.6,leaf 0.2
+Oregano, dried|oregano|Spices, oregano, dried|tsp 1
+Thyme, dried|thyme|Spices, thyme, dried|tsp 1
+Rosemary, dried|rosemary|Spices, rosemary, dried|tsp 1.2
+Garlic powder||Spices, garlic powder|tsp 3.1
+Onion powder||Spices, onion powder|tsp 2.4
+Saffron|kesar|Spices, saffron|tsp 0.7
